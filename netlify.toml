@@ -1,0 +1,9 @@
+[build]
+  publish = "netlify-redirect"
+  command = "echo 'Redirecting resume link to Vercel'"
+
+[[redirects]]
+  from = "/*"
+  to = "https://fooddelivery-java.vercel.app/:splat"
+  status = 301
+  force = true
