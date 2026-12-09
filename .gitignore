@@ -1,2 +1,28 @@
-node_modules/
+# Environment files and local credentials
 .env
+.env.*
+frontend/.env
+frontend/.env.local
+backend/.env
+backend/.env.local
+
+# Java / Maven
+backend/target/
+**/target/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Logs and editor files
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Keep checked-in environment templates
+!.env.example
+!frontend/.env.example
+!backend/.env.example
