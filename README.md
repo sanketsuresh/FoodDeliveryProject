@@ -2,16 +2,7 @@
 
 # 🍔 GoodFood — Java Full-Stack Food Delivery Platform
 
-**A production-deployed, full-stack food delivery application built with Java 17, Spring Boot 3.3, PostgreSQL (Supabase), React 18, TypeScript, and Tailwind CSS.**
 
-[[https://img.shields.io/badge/Live_App-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white]](https://fooddelivery-java.vercel.app)
-[[https://img.shields.io/badge/Backend_API-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black]](https://fooddeliveryproject.onrender.com/api/health)
-[[https://img.shields.io/badge/API_Docs-Swagger_UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black]](https://fooddeliveryproject.onrender.com/swagger-ui.html)
-[[https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white]](https://openjdk.org/)
-[[https://img.shields.io/badge/Spring_Boot-3.3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white]](https://spring.io/projects/spring-boot)
-[[https://img.shields.io/badge/PostgreSQL-Supabase-4169E1?style=for-the-badge&logo=postgresql&logoColor=white]](https://supabase.com/)
-[[https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black]](https://react.dev/)
-[[https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white]](https://www.typescriptlang.org/)
 
 </div>
 
@@ -25,8 +16,7 @@
 | **Backend REST API** | Render (Docker) | [https://fooddeliveryproject.onrender.com](https://fooddeliveryproject.onrender.com) |
 | **Interactive API Docs** | Swagger / OpenAPI | [https://fooddeliveryproject.onrender.com/swagger-ui.html](https://fooddeliveryproject.onrender.com/swagger-ui.html) |
 | **API Health Check** | Render | [https://fooddeliveryproject.onrender.com/api/health](https://fooddeliveryproject.onrender.com/api/health) |
-| **Legacy Resume Link (301)** | Netlify Redirect | [https://fooddeliveryproje.netlify.app/](https://fooddeliveryproje.netlify.app/) |
-
+|
 > **Note:** The backend runs on Render's free tier and may take ~30–50 seconds to wake up on the first request. The frontend automatically pings `/api/health` and retries cold-start requests seamlessly.
 
 ---
